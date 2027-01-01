@@ -1,0 +1,86 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/prettycreativeshane-cyber/sleepy-hollow-os/v0.2.1/docs/assets/sleepy-hollow.svg" alt="Sleepy Hollow OS" width="100%">
+</p>
+
+# Shane Schwartz
+
+**Own your work. Break the lock-in.**
+
+I build AI-assisted operating systems for real businesses. My background is in service businesses and the trades; my focus is on making the work easier to do, easier to verify, and owned by the people doing it.
+
+The code here is free to explore. The implementation work is connecting it to your actual business, testing it against your workflows, training your team, and keeping it reliable. 
+
+## Start here
+
+| Project | What it does |
+| --- | --- |
+| [**Sleepy Hollow OS**](https://github.com/prettycreativeshane-cyber/sleepy-hollow-os) | A portable, local-first framework for directing AI agents, recording decisions, approvals, and evidence. |
+| [**Expert Dataset Kit**](https://github.com/prettycreativeshane-cyber/expert-dataset-kit) | Capture and export your own expertise without locking it into one AI provider. |
+| [**Client Portal Kit**](https://github.com/prettycreativeshane-cyber/client-portal-kit) | A mobile-first starter for client intake, roadmaps, and file exchange. |
+| [**Square Ads Tracker**](https://github.com/prettycreativeshane-cyber/square-ads-tracker) | A reference for separating ad clicks from verified paid-booking evidence. |
+| [**Voice Agent Bridge**](https://github.com/prettycreativeshane-cyber/voice-agent-bridge) | A provider-neutral reference for validating voice-agent requests before action. |
+| [**Next of Kin**](https://github.com/prettycreativeshane-cyber/next-of-kin-agent-pack) | A private, local-first reference pack for bereavement and digital legacy support. |
+
+## Project library
+
+### Agent operations and reliability
+
+| Project | Purpose |
+| --- | --- |
+| [Sleepy Hollow OS](https://github.com/prettycreativeshane-cyber/sleepy-hollow-os) | Local task ownership, approvals, evidence and portable context. |
+| [Agent Watchdog](https://github.com/prettycreativeshane-cyber/agent-watchdog) | Check whether expected agent runs actually happened. |
+| [Operator Chief of Staff](https://github.com/prettycreativeshane-cyber/operator-chief-of-staff) | Evidence-based priorities and daily performance checks. |
+| [Expert Dataset Kit](https://github.com/prettycreativeshane-cyber/expert-dataset-kit) | Build a reviewed record of expert decisions locally. |
+| [Voice Agent Bridge](https://github.com/prettycreativeshane-cyber/voice-agent-bridge) | Validate requests and confirmation gates. |
+
+### Business growth and client experience
+
+| Project | Purpose |
+| --- | --- |
+| [Business Opportunity Scan](https://github.com/prettycreativeshane-cyber/business-opportunity-scan) | Identify useful business improvements with transparent recommendations. |
+| [Client Portal Kit](https://github.com/prettycreativeshane-cyber/client-portal-kit) | Give clients a place to see progress, tasks and files. |
+| [Square Ads Tracker](https://github.com/prettycreativeshane-cyber/square-ads-tracker) | Distinguish booking click signals from verified payment evidence. |
+| [Outreach Guard](https://github.com/prettycreativeshane-cyber/outreach-guard) | Prevent duplicate outreach and honor suppression lists. |
+| [Partner Onboarding Agent](https://github.com/prettycreativeshane-cyber/partner-onboarding-agent) | Check readiness, permissions and dependencies. |
+| [Story Content Agent](https://github.com/prettycreativeshane-cyber/story-content-agent) | Draft source-linked stories with consent and review. |
+
+### Service business and field operations
+
+| Project | Purpose |
+| --- | --- |
+| [Service Business Daily Brief](https://github.com/prettycreativeshane-cyber/service-business-daily-brief) | Reconcile appointments, staffing and availability. |
+| [Field Materials Agent](https://github.com/prettycreativeshane-cyber/field-materials-agent) | Reconcile materials and prepare reviewed purchasing summaries. |
+| [Inventory Replenishment Agent](https://github.com/prettycreativeshane-cyber/inventory-replenishment-agent) | Plan replenishment with clear assumptions. |
+| [Shift Swap Verifier](https://github.com/prettycreativeshane-cyber/shift-swap-verifier) | Verify agreement, coverage and scheduling conflicts. |
+| [Inbox Triage Agent](https://github.com/prettycreativeshane-cyber/inbox-triage-agent) | Sort incoming work into suggested next steps. |
+
+### Human-centered agent packs
+
+| Project | Purpose |
+| --- | --- |
+| [Next of Kin Agent Pack](https://github.com/prettycreativeshane-cyber/next-of-kin-agent-pack) | Guide families toward reliable resources at difficult times. |
+| [Dental Visit Prep Agent](https://github.com/prettycreativeshane-cyber/dental-visit-prep-agent) | Practice nonclinical visit logistics and communication. |
+
+## How I build
+
+- Start with a real problem, not a model or a tool.
+- Keep the business rules and its knowledge portable.
+- Make the agent's decisions inspectable. Record failures as well as wins.
+- Test the handoff before connecting a live account.
+- Leave consequential decisions with the people responsible for them.
+
+These public projects include reference implementations and prototypes; they are not claims of production deployments. See each repository's README, tests, license, and release notes for its actual scope. Client data and proprietary systems stay private.
+
+## Work with me
+
+Explore the code, then bring me a real workflow you want to improve.
+
+[Pretty Creative Company](https://www.prettycreative.company) · [All public repositories](https://github.com/prettycreativeshane-cyber?tab=repositories)
+
+---
+
+**Own your struggles. Own your dreams.**
+
+*Per aspera ad astra.* Through difficulties to the stars.
+
+Here's to the crazy ones. Dreamers welcome.
