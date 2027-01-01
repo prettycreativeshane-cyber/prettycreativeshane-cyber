@@ -62,6 +62,9 @@ The code here is free to explore. The implementation work is connecting it to yo
 | --- | --- |
 | [HVAC Field OS](https://github.com/prettycreativeshane-cyber/hvac-field-os) | Plan truck stock and jobs, reconcile parts, and draft field-service handoffs. |
 | [Field Service Bridge](https://github.com/prettycreativeshane-cyber/field-service-bridge) | Review and map fictional service-platform records before a verified transfer. |
+| [Smart Bin Label Kit](https://github.com/prettycreativeshane-cyber/smart-bin-label-kit) | Editable bench-bin and label reference designs for organizing parts; not physically validated. |
+| [ServiceTitan Specialist](https://github.com/prettycreativeshane-cyber/servicetitan-specialist) | Offline agent reference and safe workflow review for ServiceTitan. |
+| [Housecall Pro Specialist](https://github.com/prettycreativeshane-cyber/housecall-pro-specialist) | Offline agent reference and safe workflow review for Housecall Pro. |
 
 ### Human-centered agent packs
 
