@@ -53,6 +53,7 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Inventory Replenishment Agent](https://github.com/prettycreativeshane-cyber/inventory-replenishment-agent) | Plan replenishment with clear assumptions. |
 | [Shift Swap Verifier](https://github.com/prettycreativeshane-cyber/shift-swap-verifier) | Verify agreement, coverage and scheduling conflicts. |
 | [Inbox Triage Agent](https://github.com/prettycreativeshane-cyber/inbox-triage-agent) | Sort incoming work into suggested next steps. |
+| [SOP Training Agent](https://github.com/prettycreativeshane-cyber/sop-training-agent) | Turn procedures into practice and record review evidence. |
 
 ### Human-centered agent packs
 
@@ -60,6 +61,8 @@ The code here is free to explore. The implementation work is connecting it to yo
 | --- | --- |
 | [Next of Kin Agent Pack](https://github.com/prettycreativeshane-cyber/next-of-kin-agent-pack) | Guide families toward reliable resources at difficult times. |
 | [Dental Visit Prep Agent](https://github.com/prettycreativeshane-cyber/dental-visit-prep-agent) | Practice nonclinical visit logistics and communication. |
+| [Plain Language Tech Tutor](https://github.com/prettycreativeshane-cyber/plain-language-tech-tutor) | Guide people through technology tasks with clear, reviewable steps. |
+| [Legacy Memory Vault](https://github.com/prettycreativeshane-cyber/legacy-memory-vault) | Organize and export authorized personal memories with consent controls. |
 
 ## How I build
 
