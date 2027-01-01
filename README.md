@@ -41,6 +41,7 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Client Portal Kit](https://github.com/prettycreativeshane-cyber/client-portal-kit) | Give clients a place to see progress, tasks and files. |
 | [Square Ads Tracker](https://github.com/prettycreativeshane-cyber/square-ads-tracker) | Distinguish booking click signals from verified payment evidence. |
 | [Outreach Guard](https://github.com/prettycreativeshane-cyber/outreach-guard) | Prevent duplicate outreach and honor suppression lists. |
+| [Opportunity Research Agent](https://github.com/prettycreativeshane-cyber/opportunity-research-agent) | Review supplied public business sources and flag outreach research blockers offline. |
 | [Partner Onboarding Agent](https://github.com/prettycreativeshane-cyber/partner-onboarding-agent) | Check readiness, permissions and dependencies. |
 | [Story Content Agent](https://github.com/prettycreativeshane-cyber/story-content-agent) | Draft source-linked stories with consent and review. |
 
