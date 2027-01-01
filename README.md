@@ -56,6 +56,13 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Inbox Triage Agent](https://github.com/prettycreativeshane-cyber/inbox-triage-agent) | Sort incoming work into suggested next steps. |
 | [SOP Training Agent](https://github.com/prettycreativeshane-cyber/sop-training-agent) | Turn procedures into practice and record review evidence. |
 
+### HVAC and trade operations
+
+| Project | Purpose |
+| --- | --- |
+| [HVAC Field OS](https://github.com/prettycreativeshane-cyber/hvac-field-os) | Plan truck stock and jobs, reconcile parts, and draft field-service handoffs. |
+| [Field Service Bridge](https://github.com/prettycreativeshane-cyber/field-service-bridge) | Review and map fictional service-platform records before a verified transfer. |
+
 ### Human-centered agent packs
 
 | Project | Purpose |
