@@ -65,6 +65,9 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Smart Bin Label Kit](https://github.com/prettycreativeshane-cyber/smart-bin-label-kit) | Editable bench-bin and label reference designs for organizing parts; not physically validated. |
 | [ServiceTitan Specialist](https://github.com/prettycreativeshane-cyber/servicetitan-specialist) | Offline agent reference and safe workflow review for ServiceTitan. |
 | [Housecall Pro Specialist](https://github.com/prettycreativeshane-cyber/housecall-pro-specialist) | Offline agent reference and safe workflow review for Housecall Pro. |
+| [Jobber Specialist](https://github.com/prettycreativeshane-cyber/jobber-specialist) | Offline workflow and safe agent reference for Jobber. |
+| [FieldEdge Specialist](https://github.com/prettycreativeshane-cyber/fieldedge-specialist) | Offline workflow and safe agent reference for FieldEdge. |
+| [HVAC Office OS](https://github.com/prettycreativeshane-cyber/hvac-office-os) | Tested review-only back-office workflow reference with local Sleepy Hollow and Field OS handoffs; no live contractor accounts. |
 
 ### Human-centered agent packs
 
