@@ -34,6 +34,8 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Voice Agent Bridge](https://github.com/prettycreativeshane-cyber/voice-agent-bridge) | Validate requests and confirmation gates. |
 | [Goal Relevance Gate](https://github.com/prettycreativeshane-cyber/goal-relevance-gate) | Score an idea against current goals, park it and review it when goals change; local, review-only. |
 
+| [Agent-Ready Repo Kit](https://github.com/prettycreativeshane-cyber/agent-ready-repo-kit) | Scaffold and audit consistent agent-ready repositories, including a local read-only MCP example. |
+
 ### Business growth and client experience
 
 | Project | Purpose |
@@ -62,6 +64,7 @@ The code here is free to explore. The implementation work is connecting it to yo
 
 | Project | Purpose |
 | --- | --- |
+| [**Solo HVAC Back Office**](https://github.com/prettycreativeshane-cyber/solo-hvac-back-office) | Start here: plan an independent contractor’s day using tested local workflow packs, with review before external actions. |
 | [HVAC Field OS](https://github.com/prettycreativeshane-cyber/hvac-field-os) | Plan truck stock and jobs, reconcile parts, and draft field-service handoffs. |
 | [Field Service Bridge](https://github.com/prettycreativeshane-cyber/field-service-bridge) | Review and map fictional service-platform records before a verified transfer. |
 | [Smart Bin Label Kit](https://github.com/prettycreativeshane-cyber/smart-bin-label-kit) | Editable bench-bin and label reference designs for organizing parts; not physically validated. |
@@ -75,6 +78,8 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Office Growth](https://github.com/prettycreativeshane-cyber/office-growth) | Prepare fictional follow-up drafts and hold unclear or suppressed outreach. |
 | [Office PeopleOps](https://github.com/prettycreativeshane-cyber/office-peopleops) | Prepare reviewable contractor-team HR and onboarding drafts; no employment decisions or writes. |
 | [Office Quality](https://github.com/prettycreativeshane-cyber/office-quality) | Review service quality and process evidence before action; no external sends or writes. |
+
+| [HVAC Warranty & Rebate Kit](https://github.com/prettycreativeshane-cyber/hvac-warranty-rebate-kit) | Prepare separate warranty and rebate review packets from equipment and job details; no automatic submission or eligibility guarantee. |
 
 ### Collector communities
 
