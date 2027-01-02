@@ -68,6 +68,9 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Jobber Specialist](https://github.com/prettycreativeshane-cyber/jobber-specialist) | Offline workflow and safe agent reference for Jobber. |
 | [FieldEdge Specialist](https://github.com/prettycreativeshane-cyber/fieldedge-specialist) | Offline workflow and safe agent reference for FieldEdge. |
 | [HVAC Office OS](https://github.com/prettycreativeshane-cyber/hvac-office-os) | Tested review-only back-office workflow reference with local Sleepy Hollow and Field OS handoffs; no live contractor accounts. |
+| [Office Intake](https://github.com/prettycreativeshane-cyber/office-intake) | Review fictional contractor inquiries and flag incomplete or ambiguous requests before action. |
+| [Office Finance](https://github.com/prettycreativeshane-cyber/office-finance) | Prepare unissued invoice drafts with review gates; no live accounting or payment writes. |
+| [Office Growth](https://github.com/prettycreativeshane-cyber/office-growth) | Prepare fictional follow-up drafts and hold unclear or suppressed outreach. |
 
 ### Human-centered agent packs
 
