@@ -71,6 +71,14 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Office Intake](https://github.com/prettycreativeshane-cyber/office-intake) | Review fictional contractor inquiries and flag incomplete or ambiguous requests before action. |
 | [Office Finance](https://github.com/prettycreativeshane-cyber/office-finance) | Prepare unissued invoice drafts with review gates; no live accounting or payment writes. |
 | [Office Growth](https://github.com/prettycreativeshane-cyber/office-growth) | Prepare fictional follow-up drafts and hold unclear or suppressed outreach. |
+| [Office PeopleOps](https://github.com/prettycreativeshane-cyber/office-peopleops) | Prepare reviewable contractor-team HR and onboarding drafts; no employment decisions or writes. |
+| [Office Quality](https://github.com/prettycreativeshane-cyber/office-quality) | Review service quality and process evidence before action; no external sends or writes. |
+
+### Collector communities
+
+| Project | Purpose |
+| --- | --- |
+| [Sports Card Community](https://github.com/prettycreativeshane-cyber/sports-card-community) | A voluntary shop-mediated collection and community prototype; synthetic trades only. |
 
 ### Human-centered agent packs
 
