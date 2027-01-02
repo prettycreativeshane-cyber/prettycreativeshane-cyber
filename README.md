@@ -32,6 +32,7 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Operator Chief of Staff](https://github.com/prettycreativeshane-cyber/operator-chief-of-staff) | Evidence-based priorities and daily performance checks. |
 | [Expert Dataset Kit](https://github.com/prettycreativeshane-cyber/expert-dataset-kit) | Build a reviewed record of expert decisions locally. |
 | [Voice Agent Bridge](https://github.com/prettycreativeshane-cyber/voice-agent-bridge) | Validate requests and confirmation gates. |
+| [Goal Relevance Gate](https://github.com/prettycreativeshane-cyber/goal-relevance-gate) | Score an idea against current goals, park it and review it when goals change; local, review-only. |
 
 ### Business growth and client experience
 
@@ -55,6 +56,7 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Shift Swap Verifier](https://github.com/prettycreativeshane-cyber/shift-swap-verifier) | Verify agreement, coverage and scheduling conflicts. |
 | [Inbox Triage Agent](https://github.com/prettycreativeshane-cyber/inbox-triage-agent) | Sort incoming work into suggested next steps. |
 | [SOP Training Agent](https://github.com/prettycreativeshane-cyber/sop-training-agent) | Turn procedures into practice and record review evidence. |
+| [Franchise Operations Kit](https://github.com/prettycreativeshane-cyber/franchise-operations-kit) | Review fictional location readiness, SOP acknowledgments and weekly escalation reports. |
 
 ### HVAC and trade operations
 
@@ -79,6 +81,7 @@ The code here is free to explore. The implementation work is connecting it to yo
 | Project | Purpose |
 | --- | --- |
 | [Sports Card Community](https://github.com/prettycreativeshane-cyber/sports-card-community) | A voluntary shop-mediated collection and community prototype; synthetic trades only. |
+| [Auction Collection Logistics](https://github.com/prettycreativeshane-cyber/auction-collection-logistics) | Organize fictional collectibles pickups, custody records and route plans for review. |
 
 ### Human-centered agent packs
 
