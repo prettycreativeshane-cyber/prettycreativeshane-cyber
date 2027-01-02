@@ -33,7 +33,6 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Expert Dataset Kit](https://github.com/prettycreativeshane-cyber/expert-dataset-kit) | Build a reviewed record of expert decisions locally. |
 | [Voice Agent Bridge](https://github.com/prettycreativeshane-cyber/voice-agent-bridge) | Validate requests and confirmation gates. |
 | [Goal Relevance Gate](https://github.com/prettycreativeshane-cyber/goal-relevance-gate) | Score an idea against current goals, park it and review it when goals change; local, review-only. |
-
 | [Agent-Ready Repo Kit](https://github.com/prettycreativeshane-cyber/agent-ready-repo-kit) | Scaffold and audit consistent agent-ready repositories, including a local read-only MCP example. |
 
 ### Business growth and client experience
@@ -78,8 +77,10 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [Office Growth](https://github.com/prettycreativeshane-cyber/office-growth) | Prepare fictional follow-up drafts and hold unclear or suppressed outreach. |
 | [Office PeopleOps](https://github.com/prettycreativeshane-cyber/office-peopleops) | Prepare reviewable contractor-team HR and onboarding drafts; no employment decisions or writes. |
 | [Office Quality](https://github.com/prettycreativeshane-cyber/office-quality) | Review service quality and process evidence before action; no external sends or writes. |
-
 | [HVAC Warranty & Rebate Kit](https://github.com/prettycreativeshane-cyber/hvac-warranty-rebate-kit) | Prepare separate warranty and rebate review packets from equipment and job details; no automatic submission or eligibility guarantee. |
+| [HVAC Code Reference Kit](https://github.com/prettycreativeshane-cyber/hvac-code-reference-kit) | Local reference lookup skeleton with fictional examples; not code compliance or an actual licensed corpus. |
+| [HVAC Estimate Prep Kit](https://github.com/prettycreativeshane-cyber/hvac-estimate-prep-kit) | Prepare reviewable fictional estimates and hold missing measurements; no Manual J/D calculation or live pricing. |
+| [HVAC New Hire Onboarding](https://github.com/prettycreativeshane-cyber/hvac-new-hire-onboarding) | Customizable local onboarding app for fictional contractor profiles, tools and SOPs; no employment or certification decisions. |
 
 ### Collector communities
 
