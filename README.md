@@ -20,6 +20,7 @@ The code here is free to explore. The implementation work is connecting it to yo
 | [**Square Ads Tracker**](https://github.com/prettycreativeshane-cyber/square-ads-tracker) | A reference for separating ad clicks from verified paid-booking evidence. |
 | [**Voice Agent Bridge**](https://github.com/prettycreativeshane-cyber/voice-agent-bridge) | A provider-neutral reference for validating voice-agent requests before action. |
 | [**Next of Kin**](https://github.com/prettycreativeshane-cyber/next-of-kin-agent-pack) | A private, local-first reference pack for bereavement and digital legacy support. |
+| [**Agent Dad**](https://github.com/prettycreativeshane-cyber/agent-dad) | Free, child-centered family court preparation tools and printable private records. Repository #100. |
 
 ## Project library
 
@@ -93,6 +94,7 @@ The code here is free to explore. The implementation work is connecting it to yo
 
 | Project | Purpose |
 | --- | --- |
+| [Agent Dad](https://github.com/prettycreativeshane-cyber/agent-dad) | Find state legal-help routes, organize a private case binder and prepare printable worksheets; no legal advice or filing. |
 | [Next of Kin Agent Pack](https://github.com/prettycreativeshane-cyber/next-of-kin-agent-pack) | Guide families toward reliable resources at difficult times. |
 | [Dental Visit Prep Agent](https://github.com/prettycreativeshane-cyber/dental-visit-prep-agent) | Practice nonclinical visit logistics and communication. |
 | [Plain Language Tech Tutor](https://github.com/prettycreativeshane-cyber/plain-language-tech-tutor) | Guide people through technology tasks with clear, reviewable steps. |
